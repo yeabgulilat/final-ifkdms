@@ -124,7 +124,7 @@ export default function HomePage() {
             >
               {dark ? <Sun size={18} /> : <Moon size={18} />}
             </button>
-            <Link to="/login" className="btn-secondary hidden sm:inline-flex px-8 py-2">Sign In</Link>
+            <Link to="/login" className="btn-secondary hidden sm:inline-flex px-8 py-5">Sign In</Link>
             {/* <Link to="/register" className="btn-primary hidden md:inline-flex">Register</Link> */}
           </div>
         </div>
